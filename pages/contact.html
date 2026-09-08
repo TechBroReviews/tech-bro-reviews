@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Tech Bro Reviews</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;max-width:800px;margin:0 auto;padding:40px 20px;line-height:1.7;}
+h1{color:#6366f1;margin-bottom:20px;}
+h2{color:#f1f5f9;margin-top:30px;margin-bottom:10px;}
+a{color:#ec4899;}
+.back{display:inline-block;margin-bottom:20px;color:#6366f1;text-decoration:none;}
+.contact-card{background:#1e293b;padding:15px;border-radius:8px;margin:10px 0;}
+input,textarea{width:100%;padding:10px;margin:8px 0;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:5px;box-sizing:border-box;}
+button{padding:10px 20px;background:#6366f1;color:white;border:none;border-radius:5px;cursor:pointer;}
+button:hover{background:#4f46e5;}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">&larr; Back to Home</a>
+<h1>Contact Us</h1>
+
+<div class="contact-card">
+<p>📧 Email: <a href="mailto:techbroutube@gmail.com">techbroutube@gmail.com</a></p>
+<p>📺 YouTube: <a href="https://www.youtube.com/c/TechBroReviewsbyRishu" target="_blank">Tech Bro Reviews by Rishu</a></p>
+<p>📷 Instagram: <a href="https://www.instagram.com/techbro_reviews" target="_blank">@techbro_reviews</a></p>
+<p>👍 Facebook: <a href="https://www.facebook.com/techbroreviews" target="_blank">Tech Bro Reviews</a></p>
+</div>
+
+<h2>Send a Message</h2>
+<form id="contactForm">
+<input type="text" id="cname" placeholder="Your Name" required>
+<input type="email" id="cemail" placeholder="Your Email" required>
+<textarea id="cmessage" rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+<p id="cmsg" style="margin-top:10px;"></p>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const msg = {
+    name: document.getElementById('cname').value,
+    email: document.getElementById('cemail').value,
+    message: document.getElementById('cmessage').value,
+    date: new Date().toISOString()
+  };
+  const messages = JSON.parse(localStorage.getItem('contact_messages') || '[]');
+  messages.push(msg);
+  localStorage.setItem('contact_messages', JSON.stringify(messages));
+  document.getElementById('cmsg').textContent = 'Thank you! Your message has been received.';
+  document.getElementById('cmsg').style.color = '#10b981';
+  this.reset();
+});
+</script>
+</body>
+</html>
