@@ -55,7 +55,7 @@ header{
   background:rgba(255,255,255,0.05);border:1px solid var(--border);
   border-radius:999px;padding:6px 14px;
 }
-.search-box input{background:transparent;border:none;outline:none;color:var(--text);font-size:0.85rem;width:160px}
+.search-box input{background:transparent;border:none;outline:none;color:var(--text);font-size:0.85rem;width:170px}
 .btn-follow{
   padding:8px 16px;border-radius:10px;font-size:0.85rem;font-weight:600;
   background:rgba(255,255,255,0.06);border:1px solid var(--border);transition:.2s;
@@ -67,18 +67,17 @@ header{
 .social-pill{display:inline-flex;align-items:center;gap:7px;transition:.2s}
 .social-pill:hover{color:var(--text)}
 
-/* Hero (Compact) */
-.hero{padding:38px 0 28px}
-.hero-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:34px;align-items:center}
+.hero{padding:34px 0 24px}
+.hero-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:32px;align-items:center}
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:999px;
   background:rgba(59,130,246,0.12);border:1px solid rgba(96,165,250,0.3);
-  color:#93c5fd;font-size:0.74rem;font-weight:700;letter-spacing:0.08em;margin-bottom:14px;
+  color:#93c5fd;font-size:0.74rem;font-weight:700;letter-spacing:0.08em;margin-bottom:12px;
 }
-.hero h1{font-size:clamp(2.1rem,4.4vw,3.3rem);font-weight:900;line-height:1.08;letter-spacing:-0.03em;margin-bottom:14px}
+.hero h1{font-size:clamp(2.1rem,4.3vw,3.25rem);font-weight:900;line-height:1.08;letter-spacing:-0.03em;margin-bottom:12px}
 .grad-title{background:linear-gradient(90deg,#60a5fa 0%,#a78bfa 55%,#f472b6 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:var(--muted);font-size:0.98rem;max-width:520px;margin-bottom:20px}
-.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.hero p{color:var(--muted);font-size:0.96rem;max-width:520px;margin-bottom:18px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn-primary{
   display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;
   font-weight:700;font-size:0.92rem;background:linear-gradient(90deg,#3b82f6,#8b5cf6);color:#fff;
@@ -89,15 +88,13 @@ header{
   display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;
   font-weight:600;font-size:0.92rem;background:rgba(255,255,255,0.05);border:1px solid var(--border);transition:.2s;
 }
-.btn-secondary:hover{border-color:rgba(255,255,255,0.28)}
 .hero-visual{display:flex;justify-content:center}
-.hero-visual img{width:100%;max-width:390px;border-radius:24px;border:1px solid rgba(139,92,246,0.3);box-shadow:0 0 70px rgba(139,92,246,0.22)}
+.hero-visual img{width:100%;max-width:370px;border-radius:24px;border:1px solid rgba(139,92,246,0.3);box-shadow:0 0 70px rgba(139,92,246,0.22)}
 
-/* Top Quick Navigation Strip (Shop by Category | Featured & Reviews | Latest Videos) */
 .quick-bar{
   display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
   background:rgba(16,23,42,0.85);border:1px solid var(--border);border-radius:16px;
-  padding:12px 18px;margin-bottom:24px;
+  padding:12px 18px;margin-bottom:22px;
 }
 .quick-tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .q-tab{
@@ -106,18 +103,17 @@ header{
 }
 .q-tab:hover,.q-tab.active{background:linear-gradient(90deg,#3b82f6,#8b5cf6);border-color:transparent;color:#fff}
 
-/* 2-Column Amazon/Flipkart Storefront Layout */
-.store-layout{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:start}
+.store-layout{display:grid;grid-template-columns:265px 1fr;gap:24px;align-items:start}
 .sidebar{
   position:sticky;top:84px;
   background:var(--card);border:1px solid var(--border);border-radius:18px;padding:16px;
 }
-.side-title{font-size:0.95rem;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px;letter-spacing:0.01em}
+.side-title{font-size:0.95rem;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px}
 .cat-list{display:flex;flex-direction:column;gap:6px}
 .cat-btn{
   width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:9px 12px;border-radius:11px;border:1px solid transparent;
-  background:transparent;text-align:left;font-size:0.86rem;font-weight:600;color:var(--muted);transition:.18s;
+  background:transparent;text-align:left;font-size:0.85rem;font-weight:600;color:var(--muted);transition:.18s;
 }
 .cat-btn:hover{background:rgba(255,255,255,0.05);color:var(--text)}
 .cat-btn.active{
@@ -129,62 +125,61 @@ header{
 .cat-badge{font-size:0.74rem;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,0.07);color:var(--muted)}
 .cat-btn.active .cat-badge{background:rgba(99,102,241,0.35);color:#fff}
 
-/* Main Content Area */
 .toolbar{
   display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 16px;margin-bottom:18px;
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 16px;margin-bottom:12px;
 }
 .toolbar h2{font-size:1.1rem;font-weight:800}
-.sort-wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .sort-select{
   background:#0a0f1d;color:var(--text);border:1px solid var(--border);
   border-radius:9px;padding:7px 12px;font-size:0.84rem;font-weight:600;outline:none;
 }
 
-.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.filter-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.f-pill{
+  padding:6px 13px;border-radius:999px;font-size:0.78rem;font-weight:700;
+  background:rgba(255,255,255,0.05);border:1px solid var(--border);color:var(--muted);transition:.18s;
+}
+.f-pill:hover{color:var(--text);border-color:rgba(255,255,255,0.25)}
+.f-pill.active{background:linear-gradient(90deg,#ef4444,#ec4899);border-color:transparent;color:#fff}
+
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:15px}
 .prod-card{
   background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px;
   display:flex;flex-direction:column;transition:.2s;
 }
 .prod-card:hover{background:var(--card-hover);border-color:rgba(99,102,241,0.45);transform:translateY(-3px)}
 .prod-thumb{
-  height:185px;border-radius:12px;background:#ffffff;margin-bottom:12px;padding:10px;
+  height:175px;border-radius:12px;background:#ffffff;margin-bottom:11px;padding:10px;
   display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;
 }
 .prod-thumb img{width:100%;height:100%;object-fit:contain}
 .badge-pill{
   position:absolute;top:8px;left:8px;padding:3px 9px;border-radius:999px;
-  font-size:0.68rem;font-weight:800;background:linear-gradient(90deg,#ef4444,#ec4899);color:#fff;
+  font-size:0.66rem;font-weight:800;background:linear-gradient(90deg,#ef4444,#ec4899);color:#fff;
 }
-.prod-title{font-size:0.95rem;font-weight:700;margin-bottom:4px;line-height:1.3}
-.prod-rating{font-size:0.78rem;color:#fbbf24;margin-bottom:5px}
-.prod-desc{font-size:0.8rem;color:var(--muted);margin-bottom:10px;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prod-title{font-size:0.93rem;font-weight:700;margin-bottom:4px;line-height:1.3}
+.prod-rating{font-size:0.77rem;color:#fbbf24;margin-bottom:5px}
+.prod-desc{font-size:0.78rem;color:var(--muted);margin-bottom:10px;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .price-row{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
-.price-now{font-size:1.08rem;font-weight:800;color:#fff}
-.disc-tag{padding:2px 7px;border-radius:6px;font-size:0.72rem;font-weight:700;background:rgba(236,72,153,0.2);color:#f472b6}
-.price-mrp{font-size:0.8rem;color:var(--muted);text-decoration:line-through}
+.price-now{font-size:1.05rem;font-weight:800;color:#fff}
+.disc-tag{padding:2px 7px;border-radius:6px;font-size:0.7rem;font-weight:700;background:rgba(236,72,153,0.2);color:#f472b6}
+.price-mrp{font-size:0.78rem;color:var(--muted);text-decoration:line-through}
 .buy-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .btn-amz{
   display:inline-flex;align-items:center;justify-content:center;padding:8px 10px;border-radius:9px;
-  font-size:0.78rem;font-weight:700;background:linear-gradient(90deg,#6366f1,#8b5cf6);color:#fff;transition:.2s;
+  font-size:0.78rem;font-weight:700;background:linear-gradient(90deg,#6366f1,#8b5cf6);color:#fff;
 }
 .btn-fk{
   display:inline-flex;align-items:center;justify-content:center;padding:8px 10px;border-radius:9px;
-  font-size:0.78rem;font-weight:700;background:#1e293b;border:1px solid rgba(59,130,246,0.45);color:#fff;transition:.2s;
+  font-size:0.78rem;font-weight:700;background:#1e293b;border:1px solid rgba(59,130,246,0.45);color:#fff;
 }
 .btn-fk:hover{background:var(--fk-blue)}
 .btn-watch{
   margin-top:8px;display:inline-flex;align-items:center;justify-content:center;padding:7px 10px;border-radius:9px;
-  font-size:0.78rem;font-weight:600;background:rgba(239,68,68,0.14);border:1px solid rgba(239,68,68,0.35);color:#fca5a5;
+  font-size:0.77rem;font-weight:600;background:rgba(239,68,68,0.14);border:1px solid rgba(239,68,68,0.35);color:#fca5a5;
 }
-.load-more-wrap{text-align:center;margin-top:20px}
-.btn-more{
-  padding:10px 24px;border-radius:11px;font-size:0.88rem;font-weight:700;
-  background:rgba(255,255,255,0.06);border:1px solid var(--border);transition:.2s;
-}
-.btn-more:hover{border-color:var(--purple);background:rgba(139,92,246,0.18)}
 
-/* Sections below storefront */
 .section{padding:36px 0 12px}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px;flex-wrap:wrap}
 .sec-title{font-size:1.25rem;font-weight:800;display:flex;align-items:center;gap:10px}
@@ -237,7 +232,7 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:0.82rem}
     <div class="nav-actions">
       <div class="search-box">
         <span>🔍</span>
-        <input id="searchInput" type="search" placeholder="Search gadgets...">
+        <input id="searchInput" type="search" placeholder="Search 240+ products...">
       </div>
       <a class="btn-follow" href="https://www.youtube.com/c/TechBroReviewsbyRishu" target="_blank" rel="noopener">⭐ Subscribe</a>
     </div>
@@ -260,10 +255,10 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:0.82rem}
       <div>
         <div class="eyebrow">HONEST REVIEWS. SMARTER CHOICES.</div>
         <h1>Tech Reviews <br><span class="grad-title">You Can Trust</span></h1>
-        <p>Hands-on opinions and trending Amazon &amp; Flipkart recommendations across smartphones, audio, wearables, laptops, and automobiles.</p>
+        <p>Pick any category on the left to explore 30+ curated Amazon &amp; Flipkart deals from budget to flagship, or jump straight to our latest YouTube reviews.</p>
         <div class="hero-btns">
-          <a class="btn-primary" href="#storefront">🛍️ Shop Trending Deals</a>
-          <a class="btn-secondary" href="#videos">▶ Watch Latest Videos</a>
+          <a class="btn-primary" href="#storefront">🧩 Shop by Category</a>
+          <a class="btn-secondary" href="#videos">▶ Latest Videos</a>
         </div>
       </div>
       <div class="hero-visual">
@@ -272,17 +267,15 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:0.82rem}
     </div>
   </section>
 
-  <!-- Quick Top Navigation -->
   <div class="quick-bar">
     <div class="quick-tabs">
-      <a class="q-tab active" href="#storefront">🧩 Shop by Category</a>
+      <a class="q-tab active" href="#storefront" onclick="selectCategory('Featured')">⚡ Trending Highlights</a>
       <a class="q-tab" href="#video-picks">🎬 Featured &amp; Reviews</a>
       <a class="q-tab" href="#videos">▶ Latest Videos</a>
     </div>
-    <div style="font-size:0.82rem;color:var(--muted)">Direct Amazon &amp; Flipkart Affiliate Picks</div>
+    <div style="font-size:0.82rem;color:var(--muted)">240+ Verified Deals • Lowest to Highest Price</div>
   </div>
 
-  <!-- Amazon/Flipkart Style 2-Column Storefront -->
   <section id="storefront" class="store-layout">
     <aside class="sidebar">
       <div class="side-title">🧩 Shop by Category</div>
@@ -292,24 +285,22 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:0.82rem}
     <div>
       <div class="toolbar">
         <div>
-          <h2 id="catalogHeading">⚡ Trending &amp; Top Deals</h2>
-          <div style="font-size:0.78rem;color:var(--muted)" id="catalogCount">Loading products...</div>
+          <h2 id="catalogHeading">⚡ Top Trending Highlights</h2>
+          <div style="font-size:0.78rem;color:var(--muted)" id="catalogCount">Loading...</div>
         </div>
-        <div class="sort-wrap">
-          <select id="sortSelect" class="sort-select" aria-label="Sort products">
-            <option value="featured">Sort: Trending &amp; Featured</option>
-            <option value="rating">Sort: Top Rated</option>
-            <option value="price_asc">Price: Low to High</option>
-            <option value="price_desc">Price: High to Low</option>
-          </select>
-        </div>
+        <select id="sortSelect" class="sort-select" aria-label="Sort products">
+          <option value="price_asc">Price: Low to High</option>
+          <option value="price_desc">Price: High to Low</option>
+          <option value="best_first">Best Selling &amp; Hot Picks</option>
+          <option value="rating">Top Rated</option>
+        </select>
       </div>
+
+      <div class="filter-pills" id="filterPills"></div>
       <div class="prod-grid" id="storeGrid"></div>
-      <div class="load-more-wrap" id="loadMoreWrap"></div>
     </div>
   </section>
 
-  <!-- Featured & Reviews Section -->
   <section class="section" id="video-picks">
     <div class="sec-head">
       <div>
@@ -321,7 +312,6 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:0.82rem}
     <div class="prod-grid" id="videoProductsGrid"></div>
   </section>
 
-  <!-- Latest Videos Section -->
   <section class="section" id="videos">
     <div class="sec-head">
       <div>
@@ -380,9 +370,9 @@ function affUrl(url, store) {
   } catch (e) { return url; }
 }
 
-function parsePrice(str) {
-  if (!str) return 0;
-  const num = parseInt(String(str).replace(/[^0-9]/g, ""), 10);
+function parsePrice(p) {
+  if (p.priceNum) return p.priceNum;
+  const num = parseInt(String(p.price || "").replace(/[^0-9]/g, ""), 10);
   return isNaN(num) ? 0 : num;
 }
 
@@ -403,7 +393,7 @@ function renderCard(p) {
         ${productImg(p)}
       </div>
       <div class="prod-title">${p.name}</div>
-      <div class="prod-rating">★ ${p.rating || "4.7"} <span style="color:var(--muted)">(${p.reviewsCount || "100+"})</span></div>
+      <div class="prod-rating">★ ${p.rating || "4.6"} <span style="color:var(--muted)">(${p.reviewsCount || "100+"})</span></div>
       <p class="prod-desc">${p.description || ""}</p>
       <div class="price-row">
         <span class="price-now">${p.price || ""}</span>
@@ -420,39 +410,57 @@ function renderCard(p) {
 
 let ALL_PRODUCTS = [];
 let ALL_VIDEOS = [];
-let selectedCategory = "All";
-let visibleLimit = 8;
+let selectedCategory = "Featured";
+let selectedTag = "ALL";
 
 function renderSidebar() {
-  const counts = { All: ALL_PRODUCTS.length };
+  const counts = {};
   ALL_PRODUCTS.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
-  const items = ["All", ...Object.keys(CAT_IMAGE).filter(c => counts[c])];
+  const featCount = ALL_PRODUCTS.filter(p => p.featured).length;
+  const items = ["Featured", ...Object.keys(CAT_IMAGE).filter(c => counts[c])];
 
   document.getElementById("catSidebar").innerHTML = items.map(cat => {
     const active = selectedCategory === cat ? "active" : "";
-    const thumb = cat === "All" ? "images/hero-gadgets.png" : (CAT_IMAGE[cat] || "images/hero-gadgets.png");
-    const label = cat === "All" ? "All Trending Deals" : cat;
+    const thumb = cat === "Featured" ? "images/hero-gadgets.png" : (CAT_IMAGE[cat] || "images/hero-gadgets.png");
+    const label = cat === "Featured" ? "Trending Highlights" : cat;
+    const cnt = cat === "Featured" ? featCount : (counts[cat] || 0);
     return `
       <button class="cat-btn ${active}" onclick="selectCategory('${cat.replace(/'/g, "\'")}')">
         <span class="cat-btn-left">
           <img class="cat-mini-img" src="${thumb}" alt="">
           <span>${label}</span>
         </span>
-        <span class="cat-badge">${counts[cat] || 0}</span>
+        <span class="cat-badge">${cnt}</span>
       </button>`;
   }).join("");
 }
 
 function selectCategory(cat) {
   selectedCategory = cat;
-  visibleLimit = 8;
+  selectedTag = "ALL";
+  document.getElementById("sortSelect").value = cat === "Featured" ? "best_first" : "price_asc";
   renderSidebar();
+  renderFilterPills();
   renderStore();
 }
 
-function showMore() {
-  visibleLimit += 8;
+function selectTag(tag) {
+  selectedTag = tag;
+  renderFilterPills();
   renderStore();
+}
+
+function renderFilterPills() {
+  const tags = [
+    { id: "ALL", label: "All Items" },
+    { id: "BEST SELLER", label: "🔥 Best Selling" },
+    { id: "HOT PICK", label: "⚡ Hot Pick" },
+    { id: "BUDGET PICK", label: "💰 Budget Pick" },
+    { id: "TOP RATED", label: "⭐ Top Rated" }
+  ];
+  document.getElementById("filterPills").innerHTML = tags.map(t => `
+    <button class="f-pill ${selectedTag === t.id ? "active" : ""}" onclick="selectTag('${t.id}')">${t.label}</button>
+  `).join("");
 }
 
 function renderStore() {
@@ -460,34 +468,30 @@ function renderStore() {
   const sort = document.getElementById("sortSelect").value;
 
   let list = ALL_PRODUCTS.filter(p => {
-    const catOk = selectedCategory === "All" || p.category === selectedCategory;
-    const qOk = !q || (p.name + " " + p.category + " " + p.description).toLowerCase().includes(q);
-    return catOk && qOk;
+    if (q) {
+      return (p.name + " " + p.category + " " + p.description).toLowerCase().includes(q);
+    }
+    const catOk = selectedCategory === "Featured" ? p.featured : p.category === selectedCategory;
+    const tagOk = selectedTag === "ALL" || p.badge === selectedTag;
+    return catOk && tagOk;
   });
 
-  if (sort === "featured") {
-    list.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+  if (sort === "price_asc") {
+    list.sort((a, b) => parsePrice(a) - parsePrice(b));
+  } else if (sort === "price_desc") {
+    list.sort((a, b) => parsePrice(b) - parsePrice(a));
+  } else if (sort === "best_first") {
+    const rank = { "BEST SELLER": 4, "HOT PICK": 3, "TOP RATED": 2, "VIDEO REVIEW": 2 };
+    list.sort((a, b) => (rank[b.badge] || 0) - (rank[a.badge] || 0) || parsePrice(a) - parsePrice(b));
   } else if (sort === "rating") {
     list.sort((a, b) => (b.rating || 0) - (a.rating || 0));
-  } else if (sort === "price_asc") {
-    list.sort((a, b) => parsePrice(a.price) - parsePrice(b.price));
-  } else if (sort === "price_desc") {
-    list.sort((a, b) => parsePrice(b.price) - parsePrice(a.price));
   }
 
-  document.getElementById("catalogHeading").textContent =
-    selectedCategory === "All" ? "⚡ Trending & Top Deals" : `📦 ${selectedCategory}`;
-  document.getElementById("catalogCount").textContent = `Showing ${Math.min(visibleLimit, list.length)} of ${list.length} products`;
-
-  const shown = list.slice(0, visibleLimit);
-  document.getElementById("storeGrid").innerHTML = shown.map(renderCard).join("") || `<p style="color:var(--muted)">No matching products found.</p>`;
-
-  const moreWrap = document.getElementById("loadMoreWrap");
-  if (list.length > visibleLimit) {
-    moreWrap.innerHTML = `<button class="btn-more" onclick="showMore()">Load More (${list.length - visibleLimit} remaining) ↓</button>`;
-  } else {
-    moreWrap.innerHTML = "";
-  }
+  document.getElementById("catalogHeading").textContent = q
+    ? `🔍 Search Results for "${q}"`
+    : (selectedCategory === "Featured" ? "⚡ Top Trending Highlights (Select a Category on Left for All 30+)" : `📦 ${selectedCategory}`);
+  document.getElementById("catalogCount").textContent = `Showing ${list.length} products`;
+  document.getElementById("storeGrid").innerHTML = list.map(renderCard).join("") || `<p style="color:var(--muted)">No matching products found.</p>`;
 }
 
 function renderVideoSections() {
@@ -526,11 +530,13 @@ async function init() {
     ALL_PRODUCTS = pRes.ok ? await pRes.json() : [];
     ALL_VIDEOS = vRes.ok ? await vRes.json() : [];
   } catch (e) { console.error(e); }
+  document.getElementById("sortSelect").value = "best_first";
   renderSidebar();
+  renderFilterPills();
   renderStore();
   renderVideoSections();
-  document.getElementById("searchInput").addEventListener("input", () => { visibleLimit = 8; renderStore(); });
-  document.getElementById("sortSelect").addEventListener("change", () => { visibleLimit = 8; renderStore(); });
+  document.getElementById("searchInput").addEventListener("input", renderStore);
+  document.getElementById("sortSelect").addEventListener("change", renderStore);
 }
 init();
 </script>
