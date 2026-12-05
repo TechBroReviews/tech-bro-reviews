@@ -1,0 +1,255 @@
+[
+  {
+    "id": "vivo-x500-pro",
+    "name": "vivo X500 Pro (12GB / 256GB)",
+    "category": "Smartphones",
+    "section": "trending",
+    "badge": "TRENDING NOW",
+    "featured": true,
+    "price": "₹1,49,999",
+    "mrp": "₹1,59,999",
+    "discount": "-6%",
+    "rating": 4.8,
+    "reviewsCount": "1,240",
+    "description": "Dimensity 9600 Pro flagship with 200MP ZEISS camera, 144Hz AMOLED, and 6,510mAh battery.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=vivo+X500+Pro&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=vivo+X500+Pro&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "sony-wh-1000xm5",
+    "name": "Sony WH-1000XM5 Wireless ANC",
+    "category": "Audio",
+    "section": "trending",
+    "badge": "BEST SELLER",
+    "featured": true,
+    "price": "₹24,499",
+    "mrp": "₹34,990",
+    "discount": "-30%",
+    "rating": 4.8,
+    "reviewsCount": "2,452",
+    "description": "Industry-leading noise cancellation with crystal-clear calling and 30-hour battery life.",
+    "imageUrl": "https://rukminim2.flixcart.com/image/480/480/xif0q/headphone/v/d/g/-original-imahgr295uvptwq7.jpeg?q=80",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Sony+WH-1000XM5&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/sony-wh-1000xm5-wireless-noise-cancellation-ai-reduction-bluetooth/p/itm7f07dcc8df256?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "iphone-18-pro-max",
+    "name": "Apple iPhone 18 Pro Max",
+    "category": "Smartphones",
+    "section": "trending",
+    "badge": "HOT PICK",
+    "featured": true,
+    "price": "₹1,73,900",
+    "mrp": "₹1,79,900",
+    "discount": "-3%",
+    "rating": 4.7,
+    "reviewsCount": "455",
+    "description": "Apple A20 Pro chip, 6.9-inch Super Retina XDR OLED, and 48MP Pro Fusion triple camera.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Apple+iPhone+18+Pro+Max&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Apple+iPhone+18+Pro+Max&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "samsung-z-fold-8-ultra",
+    "name": "Samsung Galaxy Z Fold 8 Ultra",
+    "category": "Smartphones",
+    "section": "trending",
+    "badge": "FLAGSHIP",
+    "featured": false,
+    "price": "₹1,94,999",
+    "mrp": "₹2,04,999",
+    "discount": "-5%",
+    "rating": 4.7,
+    "reviewsCount": "318",
+    "description": "Snapdragon 8 Elite Gen 5 foldable powerhouse with 8-inch Dynamic AMOLED 2X & 200MP camera.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Samsung+Galaxy+Z+Fold+8+Ultra&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Samsung+Galaxy+Z+Fold+8+Ultra&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "airpods-pro-2",
+    "name": "Apple AirPods Pro (2nd Gen)",
+    "category": "Audio",
+    "section": "trending",
+    "badge": "TOP RATED",
+    "featured": false,
+    "price": "₹24,990",
+    "mrp": "₹26,900",
+    "discount": "-7%",
+    "rating": 4.8,
+    "reviewsCount": "3,120",
+    "description": "H2 chip Active Noise Cancellation, Adaptive Transparency, and USB-C MagSafe Charging Case.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Apple+AirPods+Pro+2nd+Gen&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Apple+AirPods+Pro+2nd+Gen&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "redmi-note-15-pro-plus",
+    "name": "Redmi Note 15 Pro+ 5G",
+    "category": "Smartphones",
+    "section": "trending",
+    "badge": "VALUE PICK",
+    "featured": false,
+    "price": "₹29,999",
+    "mrp": "₹34,999",
+    "discount": "-14%",
+    "rating": 4.6,
+    "reviewsCount": "1,890",
+    "description": "Curved AMOLED display, 200MP OIS camera, and 120W HyperCharge fast charging.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Redmi+Note+15+Pro+Plus+5G&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Redmi+Note+15+Pro+Plus+5G&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "vivo-x300-pro",
+    "name": "Vivo X300 Pro 5G",
+    "category": "Smartphones",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹79,999",
+    "mrp": "₹89,999",
+    "discount": "-11%",
+    "rating": 4.7,
+    "reviewsCount": "640",
+    "description": "Reviewed on Tech Bro Reviews: Real-world camera performance and flagship display.",
+    "imageUrl": "https://i.ytimg.com/vi/g7P80F2DhPo/hqdefault.jpg",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Vivo+X300+Pro&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Vivo+X300+Pro&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=g7P80F2DhPo"
+    }
+  },
+  {
+    "id": "portronics-vayu-10",
+    "name": "Portronics Vayu 10 Tyre Inflator",
+    "category": "Automobiles",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹1,699",
+    "mrp": "₹4,999",
+    "discount": "-66%",
+    "rating": 4.6,
+    "reviewsCount": "2,149",
+    "description": "150 PSI Type-C rechargeable pocket tyre air pump for car and bike—tested on our channel.",
+    "imageUrl": "https://rukminim3.flixcart.com/image/480/480/xif0q/tire-air-pump/m/4/j/150-vayu-10-rechargeable-tyre-inflator-portronics-resized-original-imahgh5tqtf2zzvg.jpeg?q=80",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Portronics+Vayu+10+Tyre+Inflator&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/portronics-vayu-10-rechargeable-tyre-inflator-150-psi-air-pump-car-bike/p/itm52a8eb806ae13?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=IW9OmzHZFHw"
+    }
+  },
+  {
+    "id": "black-decker-leaf-blower",
+    "name": "Black+Decker 18V Cordless Leaf Blower",
+    "category": "Home Gadgets",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹7,499",
+    "mrp": "₹9,999",
+    "discount": "-25%",
+    "rating": 4.5,
+    "reviewsCount": "410",
+    "description": "GWC1820PCF-B1 18V cordless blower—full Malayalam hands-on user review on Tech Bro Reviews.",
+    "imageUrl": "https://i.ytimg.com/vi/-PykvMAxVbA/hqdefault.jpg",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Black+Decker+GWC1820PCF-B1&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Black+Decker+GWC1820PCF-B1&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=-PykvMAxVbA"
+    }
+  },
+  {
+    "id": "samsung-s26-ultra",
+    "name": "Samsung Galaxy S26 Ultra",
+    "category": "Smartphones",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹1,29,999",
+    "mrp": "₹1,34,999",
+    "discount": "-4%",
+    "rating": 4.8,
+    "reviewsCount": "980",
+    "description": "Galaxy AI flagship with S-Pen, 200MP camera, and anti-reflective Dynamic AMOLED display.",
+    "imageUrl": "https://i.ytimg.com/vi/D_NkPcsA9AI/hqdefault.jpg",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Samsung+Galaxy+S26+Ultra&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Samsung+Galaxy+S26+Ultra&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=D_NkPcsA9AI"
+    }
+  },
+  {
+    "id": "samsung-z-fold-7",
+    "name": "Samsung Galaxy Z Fold 7",
+    "category": "Smartphones",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹1,64,999",
+    "mrp": "₹1,74,999",
+    "discount": "-6%",
+    "rating": 4.7,
+    "reviewsCount": "520",
+    "description": "Ultra-slim foldable with Galaxy AI multitasking—full Malayalam review on our channel.",
+    "imageUrl": "https://i.ytimg.com/vi/SZ4OdFVA18A/hqdefault.jpg",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Samsung+Galaxy+Z+Fold+7&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Samsung+Galaxy+Z+Fold+7&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=SZ4OdFVA18A"
+    }
+  }
+]
