@@ -527,7 +527,7 @@ async function init() {
       fetch("data/products.json?v=" + Date.now()),
       fetch("data/videos.json?v=" + Date.now())
     ]);
-    ALL_PRODUCTS = pRes.ok ? await pRes.json() : [];
+    ALL_PRODUCTS = (pRes.ok ? await pRes.json() : []).filter(p => p.status !== "out_of_stock");
     ALL_VIDEOS = vRes.ok ? await vRes.json() : [];
   } catch (e) { console.error(e); }
   document.getElementById("sortSelect").value = "best_first";
