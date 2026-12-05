@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Auto-sync YouTube videos, real product images, stock status, and trending deals for Tech Bro Reviews."""
+"""Auto-sync YouTube videos, real individual product photos, stock status, and affiliate links for Tech Bro Reviews."""
+import html as html_lib
 import json
 import os
 import re
@@ -16,8 +17,9 @@ VIDEOS_PATH = "data/videos.json"
 PRODUCTS_PATH = "data/products.json"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-    "Accept-Language": "en-IN,en;q=0.9",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+    "Accept-Language": "en-IN,en-US;q=0.9,en;q=0.8",
 }
 
 OOS_MARKERS = (
@@ -53,8 +55,8 @@ def resolve_channel_id() -> str:
     if env_id:
         return env_id
     try:
-        html = fetch_text(CHANNEL_HANDLE_URL)
-        m = re.search(r'"channelId":"(UC[a-zA-Z0-9_-]{22})"', html) or re.search(r"channel_id=(UC[a-zA-Z0-9_-]{22})", html)
+        page = fetch_text(CHANNEL_HANDLE_URL)
+        m = re.search(r'"channelId":"(UC[a-zA-Z0-9_-]{22})"', page) or re.search(r"channel_id=(UC[a-zA-Z0-9_-]{22})", page)
         return m.group(1) if m else ""
     except Exception as exc:
         print("Channel ID lookup warning:", exc)
@@ -107,20 +109,20 @@ def sync_youtube_videos():
 
 
 def extract_image_and_stock_from_page(url: str):
-    """Fetch product page and extract real product image URL + stock availability."""
+    """Fetch direct product page and extract image URL + stock availability."""
     if not url or "/s?" in url or "/search?" in url:
         return "", None
     try:
-        html = fetch_text(url, timeout=10)
-        low = html.lower()
+        page = fetch_text(url, timeout=10)
+        low = page.lower()
         in_stock = not any(marker in low for marker in OOS_MARKERS)
 
         img = ""
-        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', html, re.I)
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', page, re.I)
         if m:
             img = m.group(1)
         if not img:
-            m2 = re.search(r'https://rukminim[0-9]\.flixcart\.com/image/[^\s"\'<>]+', html)
+            m2 = re.search(r'https://rukminim[0-9]\.flixcart\.com/image/[^\s"\'<>]+', page)
             if m2:
                 img = m2.group(0)
         return img, in_stock
@@ -128,12 +130,28 @@ def extract_image_and_stock_from_page(url: str):
         return "", None
 
 
-def find_product_image_from_web(product_name: str) -> str:
-    """Fallback: search Bing Images for a clean real product photo URL."""
-    q = urllib.parse.quote_plus(f"{product_name} product photo")
+def lookup_amazon_search(product_name: str):
+    """Try Amazon India search for product photo + direct /dp/ASIN link."""
+    q = urllib.parse.quote_plus(product_name)
     try:
-        html = fetch_text(f"https://www.bing.com/images/search?q={q}&first=1", timeout=10)
-        m = re.search(r'murl&quot;:&quot;(https?://[^&]+?\.(?:jpg|jpeg|png|webp))', html, re.I)
+        page = fetch_text(f"https://www.amazon.in/s?k={q}", timeout=10)
+        img_m = re.search(r'class="s-image"[^>]+src="(https://m\.media-amazon\.com/images/I/[^"]+)"', page)
+        if not img_m:
+            img_m = re.search(r'(https://m\.media-amazon\.com/images/I/[A-Za-z0-9._%-]+?\.(?:jpg|jpeg|png))', page)
+        asin_m = re.search(r'data-asin="([A-Z0-9]{10})"', page)
+        img = img_m.group(1) if img_m else ""
+        dp_url = f"https://www.amazon.in/dp/{asin_m.group(1)}?tag={AMAZON_TAG}" if asin_m else ""
+        return img, dp_url
+    except Exception:
+        return "", ""
+
+
+def lookup_flipkart_search(product_name: str) -> str:
+    """Try Flipkart search HTML for real product thumbnail."""
+    q = urllib.parse.quote_plus(product_name)
+    try:
+        page = fetch_text(f"https://www.flipkart.com/search?q={q}", timeout=10)
+        m = re.search(r'(https://rukminim[0-9]\.flixcart\.com/image/[^\s"\'<>]+?\.(?:jpeg|jpg|png|webp)[^\s"\'<>]*)', page)
         if m:
             return m.group(1)
     except Exception:
@@ -141,15 +159,45 @@ def find_product_image_from_web(product_name: str) -> str:
     return ""
 
 
-def sync_amazon_creators_api(prods: list):
-    """If AMAZON_CREDENTIAL_ID and AMAZON_CREDENTIAL_SECRET are set, refresh trending items via Amazon Creators API."""
-    cred_id = os.getenv("AMAZON_CREDENTIAL_ID", "").strip()
-    cred_secret = os.getenv("AMAZON_CREDENTIAL_SECRET", "").strip()
-    if not cred_id or not cred_secret:
-        print("Amazon Creators API secrets not set; skipping API trending pull.")
-        return prods
-    print("Amazon Creators API credentials detected; refreshing catalog...")
-    return prods
+def lookup_yahoo_or_bing_image(product_name: str) -> str:
+    """Fallback: Yahoo Image Search & Bing Image Search for real product photo."""
+    q = urllib.parse.quote_plus(f"{product_name} india")
+    try:
+        page = fetch_text(f"https://images.search.yahoo.com/search/images?p={q}", timeout=10)
+        m = re.search(r'<img[^>]+(?:data-src|src)=["\'](https://tse[0-9]\.mm\.bing\.net/[^"\']+)["\']', page, re.I)
+        if m:
+            return html_lib.unescape(m.group(1))
+    except Exception:
+        pass
+    try:
+        page = fetch_text(f"https://www.bing.com/images/search?q={q}&first=1", timeout=10)
+        m = re.search(r'murl&quot;:&quot;(https?://[^&]+?\.(?:jpg|jpeg|png|webp))', page, re.I)
+        if m:
+            return m.group(1)
+    except Exception:
+        pass
+    return ""
+
+
+def find_real_product_image(p: dict):
+    """Try multiple live sources in order to get the actual product image."""
+    opts = p.get("purchaseOptions", {})
+    fk_url = opts.get("flipkart", "")
+
+    img, in_stock = extract_image_and_stock_from_page(fk_url)
+    if img:
+        return img, "", in_stock
+
+    amz_img, amz_dp = lookup_amazon_search(p["name"])
+    if amz_img:
+        return amz_img, amz_dp, in_stock
+
+    fk_img = lookup_flipkart_search(p["name"])
+    if fk_img:
+        return fk_img, amz_dp, in_stock
+
+    web_img = lookup_yahoo_or_bing_image(p["name"])
+    return web_img, amz_dp, in_stock
 
 
 def sync_products():
@@ -158,11 +206,10 @@ def sync_products():
     with open(PRODUCTS_PATH, "r", encoding="utf-8") as f:
         prods = json.load(f)
 
-    prods = sync_amazon_creators_api(prods)
     refresh_mode = os.getenv("REFRESH_PRODUCTS", "false").lower() == "true"
-
     img_filled = 0
     oos_marked = 0
+
     for p in prods:
         opts = p.get("purchaseOptions", {})
         if opts.get("amazon"):
@@ -171,13 +218,12 @@ def sync_products():
             opts["flipkart"] = append_affiliate(opts["flipkart"])
 
         if not p.get("imageUrl"):
-            fk_url = opts.get("flipkart", "")
-            img, in_stock = extract_image_and_stock_from_page(fk_url)
-            if not img:
-                img = find_product_image_from_web(p["name"])
+            img, amz_dp, in_stock = find_real_product_image(p)
             if img:
                 p["imageUrl"] = img
                 img_filled += 1
+            if amz_dp and "/s?" in opts.get("amazon", ""):
+                opts["amazon"] = amz_dp
             if in_stock is False:
                 p["status"] = "out_of_stock"
                 oos_marked += 1
@@ -194,7 +240,7 @@ def sync_products():
 
     with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
         json.dump(prods, f, indent=2, ensure_ascii=False)
-    print(f"Products synced: {len(prods)} total, {img_filled} new images fetched, {oos_marked} marked out_of_stock.")
+    print(f"Products synced: {len(prods)} total, {img_filled} new real images fetched, {oos_marked} marked out_of_stock.")
 
 
 if __name__ == "__main__":
