@@ -15,31 +15,8 @@
     "imageUrl": "",
     "status": "available",
     "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=vivo+X500+Pro&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/search?q=vivo+X500+Pro&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
-    },
-    "videos": {
-      "youtube": ""
-    }
-  },
-  {
-    "id": "sony-wh-1000xm5",
-    "name": "Sony WH-1000XM5 Wireless ANC",
-    "category": "Audio",
-    "section": "trending",
-    "badge": "BEST SELLER",
-    "featured": true,
-    "price": "₹24,499",
-    "mrp": "₹34,990",
-    "discount": "-30%",
-    "rating": 4.8,
-    "reviewsCount": "2,452",
-    "description": "Industry-leading noise cancellation with crystal-clear calling and 30-hour battery life.",
-    "imageUrl": "https://rukminim2.flixcart.com/image/480/480/xif0q/headphone/v/d/g/-original-imahgr295uvptwq7.jpeg?q=80",
-    "status": "available",
-    "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=Sony+WH-1000XM5&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/sony-wh-1000xm5-wireless-noise-cancellation-ai-reduction-bluetooth/p/itm7f07dcc8df256?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+      "amazon": "https://www.amazon.in/s?k=vivo+X500+Pro+(12GB+/+256GB)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=vivo+X500+Pro+(12GB+/+256GB)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
       "youtube": ""
@@ -92,29 +69,6 @@
     }
   },
   {
-    "id": "airpods-pro-2",
-    "name": "Apple AirPods Pro (2nd Gen)",
-    "category": "Audio",
-    "section": "trending",
-    "badge": "TOP RATED",
-    "featured": false,
-    "price": "₹24,990",
-    "mrp": "₹26,900",
-    "discount": "-7%",
-    "rating": 4.8,
-    "reviewsCount": "3,120",
-    "description": "H2 chip Active Noise Cancellation, Adaptive Transparency, and USB-C MagSafe Charging Case.",
-    "imageUrl": "",
-    "status": "available",
-    "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=Apple+AirPods+Pro+2nd+Gen&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/search?q=Apple+AirPods+Pro+2nd+Gen&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
-    },
-    "videos": {
-      "youtube": ""
-    }
-  },
-  {
     "id": "redmi-note-15-pro-plus",
     "name": "Redmi Note 15 Pro+ 5G",
     "category": "Smartphones",
@@ -130,8 +84,31 @@
     "imageUrl": "",
     "status": "available",
     "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=Redmi+Note+15+Pro+Plus+5G&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/search?q=Redmi+Note+15+Pro+Plus+5G&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+      "amazon": "https://www.amazon.in/s?k=Redmi+Note+15+Pro++5G&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Redmi+Note+15+Pro++5G&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "oppo-k14-plus-5g",
+    "name": "OPPO K14 Plus 5G",
+    "category": "Smartphones",
+    "section": "trending",
+    "badge": "BATTERY KING",
+    "featured": false,
+    "price": "₹25,999",
+    "mrp": "₹29,999",
+    "discount": "-13%",
+    "rating": 4.5,
+    "reviewsCount": "840",
+    "description": "Dimensity 7360 Max, 8,000mAh massive battery, 144Hz AMOLED display, and 45W SUPERVOOC.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=OPPO+K14+Plus+5G&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=OPPO+K14+Plus+5G&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
       "youtube": ""
@@ -153,57 +130,11 @@
     "imageUrl": "https://i.ytimg.com/vi/g7P80F2DhPo/hqdefault.jpg",
     "status": "available",
     "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=Vivo+X300+Pro&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/search?q=Vivo+X300+Pro&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+      "amazon": "https://www.amazon.in/s?k=Vivo+X300+Pro+5G&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Vivo+X300+Pro+5G&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
       "youtube": "https://www.youtube.com/watch?v=g7P80F2DhPo"
-    }
-  },
-  {
-    "id": "portronics-vayu-10",
-    "name": "Portronics Vayu 10 Tyre Inflator",
-    "category": "Automobiles",
-    "section": "video_pick",
-    "badge": "VIDEO REVIEW",
-    "featured": false,
-    "price": "₹1,699",
-    "mrp": "₹4,999",
-    "discount": "-66%",
-    "rating": 4.6,
-    "reviewsCount": "2,149",
-    "description": "150 PSI Type-C rechargeable pocket tyre air pump for car and bike—tested on our channel.",
-    "imageUrl": "https://rukminim3.flixcart.com/image/480/480/xif0q/tire-air-pump/m/4/j/150-vayu-10-rechargeable-tyre-inflator-portronics-resized-original-imahgh5tqtf2zzvg.jpeg?q=80",
-    "status": "available",
-    "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=Portronics+Vayu+10+Tyre+Inflator&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/portronics-vayu-10-rechargeable-tyre-inflator-150-psi-air-pump-car-bike/p/itm52a8eb806ae13?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
-    },
-    "videos": {
-      "youtube": "https://www.youtube.com/watch?v=IW9OmzHZFHw"
-    }
-  },
-  {
-    "id": "black-decker-leaf-blower",
-    "name": "Black+Decker 18V Cordless Leaf Blower",
-    "category": "Home Gadgets",
-    "section": "video_pick",
-    "badge": "VIDEO REVIEW",
-    "featured": false,
-    "price": "₹7,499",
-    "mrp": "₹9,999",
-    "discount": "-25%",
-    "rating": 4.5,
-    "reviewsCount": "410",
-    "description": "GWC1820PCF-B1 18V cordless blower—full Malayalam hands-on user review on Tech Bro Reviews.",
-    "imageUrl": "https://i.ytimg.com/vi/-PykvMAxVbA/hqdefault.jpg",
-    "status": "available",
-    "purchaseOptions": {
-      "amazon": "https://www.amazon.in/s?k=Black+Decker+GWC1820PCF-B1&tag=techbroreview-21",
-      "flipkart": "https://www.flipkart.com/search?q=Black+Decker+GWC1820PCF-B1&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
-    },
-    "videos": {
-      "youtube": "https://www.youtube.com/watch?v=-PykvMAxVbA"
     }
   },
   {
@@ -250,6 +181,673 @@
     },
     "videos": {
       "youtube": "https://www.youtube.com/watch?v=SZ4OdFVA18A"
+    }
+  },
+  {
+    "id": "sony-wh-1000xm5",
+    "name": "Sony WH-1000XM5 Wireless ANC",
+    "category": "Audio",
+    "section": "trending",
+    "badge": "BEST SELLER",
+    "featured": true,
+    "price": "₹24,499",
+    "mrp": "₹34,990",
+    "discount": "-30%",
+    "rating": 4.8,
+    "reviewsCount": "2,452",
+    "description": "Industry-leading noise cancellation with crystal-clear calling and 30-hour battery life.",
+    "imageUrl": "https://rukminim2.flixcart.com/image/480/480/xif0q/headphone/v/d/g/-original-imahgr295uvptwq7.jpeg?q=80",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Sony+WH-1000XM5+Wireless+ANC&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/sony-wh-1000xm5-wireless-noise-cancellation-ai-reduction-bluetooth/p/itm7f07dcc8df256?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "airpods-pro-2",
+    "name": "Apple AirPods Pro (2nd Gen)",
+    "category": "Audio",
+    "section": "trending",
+    "badge": "TOP RATED",
+    "featured": false,
+    "price": "₹24,990",
+    "mrp": "₹26,900",
+    "discount": "-7%",
+    "rating": 4.8,
+    "reviewsCount": "3,120",
+    "description": "H2 chip Active Noise Cancellation, Adaptive Transparency, and USB-C MagSafe Charging Case.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Apple+AirPods+Pro+(2nd+Gen)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Apple+AirPods+Pro+(2nd+Gen)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "oneplus-buds-pro-3",
+    "name": "OnePlus Buds Pro 3",
+    "category": "Audio",
+    "section": "trending",
+    "badge": "TRENDING",
+    "featured": false,
+    "price": "₹11,999",
+    "mrp": "₹13,999",
+    "discount": "-14%",
+    "rating": 4.6,
+    "reviewsCount": "1,450",
+    "description": "Dynaudio dual-driver sound, 50dB adaptive ANC, and up to 43 hours total playback.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=OnePlus+Buds+Pro+3&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=OnePlus+Buds+Pro+3&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "boat-nirvana-anc",
+    "name": "boAt Nirvana 751 ANC",
+    "category": "Audio",
+    "section": "trending",
+    "badge": "BUDGET PICK",
+    "featured": false,
+    "price": "₹3,999",
+    "mrp": "₹7,990",
+    "discount": "-50%",
+    "rating": 4.5,
+    "reviewsCount": "4,210",
+    "description": "Hybrid ANC up to 33dB, 65-hour battery backup, and ASAP fast charging.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=boAt+Nirvana+751+ANC&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=boAt+Nirvana+751+ANC&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "samsung-galaxy-watch-8",
+    "name": "Samsung Galaxy Watch 8",
+    "category": "Wearables",
+    "section": "trending",
+    "badge": "NEW LAUNCH",
+    "featured": false,
+    "price": "₹18,999",
+    "mrp": "₹24,999",
+    "discount": "-24%",
+    "rating": 4.7,
+    "reviewsCount": "760",
+    "description": "5ATM + IP68 rugged build, 32GB storage, GPS, and advanced health/BP tracking.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Samsung+Galaxy+Watch+8&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Samsung+Galaxy+Watch+8&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "vivo-watch-gt-2",
+    "name": "Vivo Watch GT 2",
+    "category": "Wearables",
+    "section": "trending",
+    "badge": "25-DAY BATTERY",
+    "featured": false,
+    "price": "₹14,999",
+    "mrp": "₹17,999",
+    "discount": "-17%",
+    "rating": 4.6,
+    "reviewsCount": "290",
+    "description": "2.07-inch AMOLED display, Bluetooth 5.4 calling, GPS, and up to 25 days battery.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Vivo+Watch+GT+2&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Vivo+Watch+GT+2&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "realme-watch-5",
+    "name": "Realme Watch 5",
+    "category": "Wearables",
+    "section": "trending",
+    "badge": "VALUE PICK",
+    "featured": false,
+    "price": "₹4,499",
+    "mrp": "₹5,999",
+    "discount": "-25%",
+    "rating": 4.5,
+    "reviewsCount": "1,120",
+    "description": "Crisp AMOLED display, Bluetooth calling, SpO2, and 100+ sports modes.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Realme+Watch+5&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Realme+Watch+5&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "boat-storm-blaze",
+    "name": "boAt Storm Blaze Smartwatch",
+    "category": "Wearables",
+    "section": "trending",
+    "badge": "BUDGET HIT",
+    "featured": false,
+    "price": "₹1,199",
+    "mrp": "₹3,999",
+    "discount": "-70%",
+    "rating": 4.4,
+    "reviewsCount": "3,400",
+    "description": "Affordable everyday smartwatch with Bluetooth calling, fitness tracking, and IP68.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=boAt+Storm+Blaze+Smartwatch&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=boAt+Storm+Blaze+Smartwatch&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "macbook-air-m5-2026",
+    "name": "Apple MacBook Air M5 (2026, 16GB/512GB)",
+    "category": "Laptops & Computers",
+    "section": "trending",
+    "badge": "TOP PICK",
+    "featured": false,
+    "price": "₹1,25,990",
+    "mrp": "₹1,49,900",
+    "discount": "-16%",
+    "rating": 4.9,
+    "reviewsCount": "2,875",
+    "description": "Apple M5 chip, 13.6-inch Liquid Retina display, 1.24kg ultralight fanless design.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Apple+MacBook+Air+M5+(2026,+16GB/512GB)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Apple+MacBook+Air+M5+(2026,+16GB/512GB)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "macbook-neo-2026",
+    "name": "Apple MacBook Neo A18 Pro (2026)",
+    "category": "Laptops & Computers",
+    "section": "trending",
+    "badge": "NEW 2026",
+    "featured": false,
+    "price": "₹71,990",
+    "mrp": "₹79,900",
+    "discount": "-10%",
+    "rating": 4.7,
+    "reviewsCount": "1,761",
+    "description": "13-inch Liquid Retina display, Apple A18 Pro chip, 1.23kg—great entry MacBook.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Apple+MacBook+Neo+A18+Pro+(2026)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Apple+MacBook+Neo+A18+Pro+(2026)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "asus-vivobook-15-2026",
+    "name": "ASUS Vivobook 15 (Core 5 / 16GB / 512GB)",
+    "category": "Laptops & Computers",
+    "section": "trending",
+    "badge": "STUDENT PICK",
+    "featured": false,
+    "price": "₹52,990",
+    "mrp": "₹69,990",
+    "discount": "-24%",
+    "rating": 4.6,
+    "reviewsCount": "1,310",
+    "description": "Intel Core 5 120U, 16GB RAM, 512GB NVMe SSD, and Windows 11 Home.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=ASUS+Vivobook+15+(Core+5+/+16GB+/+512GB)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=ASUS+Vivobook+15+(Core+5+/+16GB+/+512GB)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "lenovo-loq-rtx5060",
+    "name": "Lenovo LOQ Gaming (i7 / RTX 5060)",
+    "category": "Laptops & Computers",
+    "section": "trending",
+    "badge": "GAMING BEAST",
+    "featured": false,
+    "price": "₹1,65,990",
+    "mrp": "₹1,84,990",
+    "discount": "-10%",
+    "rating": 4.7,
+    "reviewsCount": "410",
+    "description": "14th Gen Intel Core i7-14700HX, 16GB DDR5, and 8GB NVIDIA GeForce RTX 5060.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Lenovo+LOQ+Gaming+(i7+/+RTX+5060)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Lenovo+LOQ+Gaming+(i7+/+RTX+5060)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "hp-omnibook-5-ai",
+    "name": "HP OmniBook 5 AI Laptop (Core Ultra 5)",
+    "category": "Laptops & Computers",
+    "section": "trending",
+    "badge": "AI LAPTOP",
+    "featured": false,
+    "price": "₹1,04,990",
+    "mrp": "₹1,19,990",
+    "discount": "-13%",
+    "rating": 4.6,
+    "reviewsCount": "340",
+    "description": "Intel Core Ultra 5 225U, 16GB LPDDR5, 1TB SSD, and 16-inch WUXGA display.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=HP+OmniBook+5+AI+Laptop+(Core+Ultra+5)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=HP+OmniBook+5+AI+Laptop+(Core+Ultra+5)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "black-decker-leaf-blower",
+    "name": "Black+Decker 18V Cordless Leaf Blower",
+    "category": "Home Gadgets",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹7,499",
+    "mrp": "₹9,999",
+    "discount": "-25%",
+    "rating": 4.5,
+    "reviewsCount": "410",
+    "description": "GWC1820PCF-B1 18V cordless blower—full Malayalam hands-on user review on Tech Bro Reviews.",
+    "imageUrl": "https://i.ytimg.com/vi/-PykvMAxVbA/hqdefault.jpg",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Black+Decker+18V+Cordless+Leaf+Blower&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Black+Decker+18V+Cordless+Leaf+Blower&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=-PykvMAxVbA"
+    }
+  },
+  {
+    "id": "samsung-301l-fridge",
+    "name": "Samsung 301L 5-in-1 Convertible Fridge",
+    "category": "Home Gadgets",
+    "section": "trending",
+    "badge": "HOME DEAL",
+    "featured": false,
+    "price": "₹34,990",
+    "mrp": "₹46,990",
+    "discount": "-26%",
+    "rating": 4.6,
+    "reviewsCount": "2,100",
+    "description": "Digital Inverter frost-free double door refrigerator with Twin Cooling Plus.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Samsung+301L+5-in-1+Convertible+Fridge&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Samsung+301L+5-in-1+Convertible+Fridge&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "vguard-zio-5l-geyser",
+    "name": "V-Guard Zio 5L Instant Water Heater",
+    "category": "Home Gadgets",
+    "section": "trending",
+    "badge": "WINTER PICK",
+    "featured": false,
+    "price": "₹3,699",
+    "mrp": "₹5,490",
+    "discount": "-33%",
+    "rating": 4.5,
+    "reviewsCount": "1,850",
+    "description": "3000W rapid heating, rust-proof body, and 4-layer safety for bathrooms and kitchens.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=V-Guard+Zio+5L+Instant+Water+Heater&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=V-Guard+Zio+5L+Instant+Water+Heater&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "agaro-robot-vacuum",
+    "name": "AGARO Alpha Robot Vacuum & Mop",
+    "category": "Home Gadgets",
+    "section": "trending",
+    "badge": "SMART HOME",
+    "featured": false,
+    "price": "₹22,999",
+    "mrp": "₹45,990",
+    "discount": "-50%",
+    "rating": 4.5,
+    "reviewsCount": "960",
+    "description": "LiDAR navigation, 3200Pa suction, and app-controlled automated home cleaning.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=AGARO+Alpha+Robot+Vacuum+&+Mop&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=AGARO+Alpha+Robot+Vacuum+&+Mop&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "samsung-20000mah-45w",
+    "name": "Samsung 20000mAh 45W Fast Power Bank",
+    "category": "Gadgets & Accessories",
+    "section": "trending",
+    "badge": "FAST CHARGE",
+    "featured": false,
+    "price": "₹3,799",
+    "mrp": "₹4,999",
+    "discount": "-24%",
+    "rating": 4.7,
+    "reviewsCount": "1,620",
+    "description": "45W Super Fast Charging 2.0 with triple USB-C output for phones and tablets.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Samsung+20000mAh+45W+Fast+Power+Bank&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Samsung+20000mAh+45W+Fast+Power+Bank&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "urbn-20000mah-70w",
+    "name": "URBN 20000mAh 70W Nano Power Bank",
+    "category": "Gadgets & Accessories",
+    "section": "trending",
+    "badge": "LAPTOP CHARGE",
+    "featured": false,
+    "price": "₹4,499",
+    "mrp": "₹5,999",
+    "discount": "-25%",
+    "rating": 4.6,
+    "reviewsCount": "730",
+    "description": "Ultra-compact pocket power bank capable of fast charging MacBooks and phones.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=URBN+20000mAh+70W+Nano+Power+Bank&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=URBN+20000mAh+70W+Nano+Power+Bank&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "anker-65w-gan",
+    "name": "Anker 65W 3-Port GaN Fast Charger",
+    "category": "Gadgets & Accessories",
+    "section": "trending",
+    "badge": "ESSENTIAL",
+    "featured": false,
+    "price": "₹2,999",
+    "mrp": "₹4,499",
+    "discount": "-33%",
+    "rating": 4.8,
+    "reviewsCount": "2,340",
+    "description": "Compact GaN II charger for laptop, smartphone, and earbuds simultaneously.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Anker+65W+3-Port+GaN+Fast+Charger&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Anker+65W+3-Port+GaN+Fast+Charger&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "sandisk-1tb-ssd",
+    "name": "SanDisk Extreme 1TB Portable SSD",
+    "category": "Gadgets & Accessories",
+    "section": "trending",
+    "badge": "CREATOR GEAR",
+    "featured": false,
+    "price": "₹9,499",
+    "mrp": "₹14,500",
+    "discount": "-34%",
+    "rating": 4.8,
+    "reviewsCount": "3,900",
+    "description": "1050MB/s read speed, IP65 water/dust resistance—ideal for 4K video editing.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=SanDisk+Extreme+1TB+Portable+SSD&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=SanDisk+Extreme+1TB+Portable+SSD&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "lg-55-4k-webos-tv",
+    "name": "LG 55-inch 4K Smart WebOS TV (2026)",
+    "category": "Electronics",
+    "section": "trending",
+    "badge": "TOP TV DEAL",
+    "featured": false,
+    "price": "₹44,990",
+    "mrp": "₹71,990",
+    "discount": "-38%",
+    "rating": 4.7,
+    "reviewsCount": "2,410",
+    "description": "α5 AI Processor 4K Gen7, HDR10 Pro, and built-in WebOS streaming apps.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=LG+55-inch+4K+Smart+WebOS+TV+(2026)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=LG+55-inch+4K+Smart+WebOS+TV+(2026)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "dji-osmo-mobile-6",
+    "name": "DJI Osmo Mobile 6 Smartphone Gimbal",
+    "category": "Electronics",
+    "section": "trending",
+    "badge": "VLOGGING GEAR",
+    "featured": false,
+    "price": "₹11,990",
+    "mrp": "₹15,990",
+    "discount": "-25%",
+    "rating": 4.7,
+    "reviewsCount": "1,180",
+    "description": "3-axis stabilization, ActiveTrack 6.0, and built-in extension rod for creators.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=DJI+Osmo+Mobile+6+Smartphone+Gimbal&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=DJI+Osmo+Mobile+6+Smartphone+Gimbal&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "rode-wireless-me",
+    "name": "Rode Wireless ME Dual Mic System",
+    "category": "Electronics",
+    "section": "trending",
+    "badge": "CREATOR AUDIO",
+    "featured": false,
+    "price": "₹14,999",
+    "mrp": "₹18,500",
+    "discount": "-19%",
+    "rating": 4.8,
+    "reviewsCount": "670",
+    "description": "Broadcast-grade wireless lavalier mic with GainAssist for YouTube & Reels.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Rode+Wireless+ME+Dual+Mic+System&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Rode+Wireless+ME+Dual+Mic+System&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "lg-27-4k-monitor",
+    "name": "LG 27-inch 4K UHD IPS Monitor",
+    "category": "Electronics",
+    "section": "trending",
+    "badge": "DESK SETUP",
+    "featured": false,
+    "price": "₹26,499",
+    "mrp": "₹38,000",
+    "discount": "-30%",
+    "rating": 4.6,
+    "reviewsCount": "1,540",
+    "description": "99% sRGB color accuracy, HDR10, and USB-C / HDMI connectivity for editing.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=LG+27-inch+4K+UHD+IPS+Monitor&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=LG+27-inch+4K+UHD+IPS+Monitor&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "portronics-vayu-10",
+    "name": "Portronics Vayu 10 Tyre Inflator",
+    "category": "Automobiles",
+    "section": "video_pick",
+    "badge": "VIDEO REVIEW",
+    "featured": false,
+    "price": "₹1,699",
+    "mrp": "₹4,999",
+    "discount": "-66%",
+    "rating": 4.6,
+    "reviewsCount": "2,149",
+    "description": "150 PSI Type-C rechargeable pocket tyre air pump for car and bike—tested on our channel.",
+    "imageUrl": "https://rukminim3.flixcart.com/image/480/480/xif0q/tire-air-pump/m/4/j/150-vayu-10-rechargeable-tyre-inflator-portronics-resized-original-imahgh5tqtf2zzvg.jpeg?q=80",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Portronics+Vayu+10+Tyre+Inflator&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/portronics-vayu-10-rechargeable-tyre-inflator-150-psi-air-pump-car-bike/p/itm52a8eb806ae13?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": "https://www.youtube.com/watch?v=IW9OmzHZFHw"
+    }
+  },
+  {
+    "id": "70mai-a500s-dashcam",
+    "name": "70mai Pro Plus+ A500S Dual Dashcam",
+    "category": "Automobiles",
+    "section": "trending",
+    "badge": "CAR SAFETY",
+    "featured": false,
+    "price": "₹11,499",
+    "mrp": "₹15,999",
+    "discount": "-28%",
+    "rating": 4.7,
+    "reviewsCount": "3,250",
+    "description": "2.7K front + 1080p rear recording with built-in GPS, ADAS, and Sony STARVIS sensor.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=70mai+Pro+Plus++A500S+Dual+Dashcam&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=70mai+Pro+Plus++A500S+Dual+Dashcam&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "qubo-dashcam-pro-4k",
+    "name": "Qubo Car Dashcam Pro 4K (Hero Group)",
+    "category": "Automobiles",
+    "section": "trending",
+    "badge": "MADE IN INDIA",
+    "featured": false,
+    "price": "₹8,990",
+    "mrp": "₹12,990",
+    "discount": "-31%",
+    "rating": 4.5,
+    "reviewsCount": "1,890",
+    "description": "4K UHD recording, supercapacitor for Indian heat, and Wi-Fi app video download.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Qubo+Car+Dashcam+Pro+4K+(Hero+Group)&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Qubo+Car+Dashcam+Pro+4K+(Hero+Group)&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
+    }
+  },
+  {
+    "id": "bergmann-typhoon-vacuum",
+    "name": "Bergmann Typhoon Car Vacuum Cleaner",
+    "category": "Automobiles",
+    "section": "trending",
+    "badge": "BEST SELLER",
+    "featured": false,
+    "price": "₹2,199",
+    "mrp": "₹3,499",
+    "discount": "-37%",
+    "rating": 4.5,
+    "reviewsCount": "4,500",
+    "description": "150W high-suction 12V car vacuum with HEPA filter and crevice attachments.",
+    "imageUrl": "",
+    "status": "available",
+    "purchaseOptions": {
+      "amazon": "https://www.amazon.in/s?k=Bergmann+Typhoon+Car+Vacuum+Cleaner&tag=techbroreview-21",
+      "flipkart": "https://www.flipkart.com/search?q=Bergmann+Typhoon+Car+Vacuum+Cleaner&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
+    },
+    "videos": {
+      "youtube": ""
     }
   }
 ]
