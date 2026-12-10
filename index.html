@@ -206,11 +206,43 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:0.82rem}
 .foot-links{display:flex;flex-wrap:wrap;gap:16px}
 
 @media(max-width:940px){
-  .hero-grid,.store-layout{grid-template-columns:1fr}
-  .sidebar{position:static}
-  .cat-list{flex-direction:row;overflow-x:auto;padding-bottom:6px}
-  .cat-btn{width:auto;white-space:nowrap}
+  html,body,main,.container{max-width:100%;overflow-x:hidden}
+  .hero-grid,.store-layout{grid-template-columns:minmax(0,1fr)}
+  .store-layout > *,.hero-grid > *{min-width:0;max-width:100%}
+  .sidebar{position:static;width:100%;max-width:100%;padding:12px}
+  .cat-list{flex-direction:row;flex-wrap:wrap;gap:6px;width:100%}
+  .cat-btn{width:auto;white-space:nowrap;padding:7px 10px;font-size:0.8rem}
   .nav-links{display:none}
+}
+@media(max-width:640px){
+  .container{padding:0 14px}
+  .nav-row{gap:8px;height:60px}
+  .brand{font-size:0.9rem;gap:7px;flex-shrink:0}
+  .brand img{width:30px;height:30px}
+  .search-box{padding:5px 10px;flex:1;min-width:0;max-width:160px}
+  .search-box input{width:100%;min-width:0;font-size:0.8rem}
+  .btn-follow{padding:7px 10px;font-size:0.76rem;white-space:nowrap;flex-shrink:0}
+  .social-strip .container{gap:10px 16px;padding:8px 14px;font-size:0.76rem}
+  .hero{padding:22px 0 18px}
+  .hero h1{font-size:1.95rem}
+  .hero-btns a{flex:1;justify-content:center;min-width:140px;padding:11px 14px;font-size:0.86rem}
+  .quick-bar{padding:10px 12px}
+  .q-tab{padding:7px 12px;font-size:0.78rem}
+  .toolbar{padding:10px 12px}
+  .sort-select{width:100%}
+  .prod-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .prod-card{padding:10px;min-width:0}
+  .prod-thumb{height:132px;padding:6px}
+  .prod-title{font-size:0.83rem}
+  .buy-btns{grid-template-columns:1fr;gap:6px}
+  .video-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .trust-item{padding:12px}
+  .foot-row{flex-direction:column;text-align:center;gap:10px}
+  .foot-links{justify-content:center;gap:12px}
+}
+@media(max-width:380px){
+  .prod-grid,.trust-grid{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
