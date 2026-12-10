@@ -3,54 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact - Tech Bro Reviews</title>
+<title>Contact & Collaborations — Tech Bro Reviews</title>
+<link rel="icon" href="../images/logo.png">
 <style>
-body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;max-width:800px;margin:0 auto;padding:40px 20px;line-height:1.7;}
-h1{color:#6366f1;margin-bottom:20px;}
-h2{color:#f1f5f9;margin-top:30px;margin-bottom:10px;}
-a{color:#ec4899;}
-.back{display:inline-block;margin-bottom:20px;color:#6366f1;text-decoration:none;}
-.contact-card{background:#1e293b;padding:15px;border-radius:8px;margin:10px 0;}
-input,textarea{width:100%;padding:10px;margin:8px 0;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:5px;box-sizing:border-box;}
-button{padding:10px 20px;background:#6366f1;color:white;border:none;border-radius:5px;cursor:pointer;}
-button:hover{background:#4f46e5;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Inter,system-ui,-apple-system,sans-serif;
+  background:#060913;color:#f8fafc;
+  max-width:780px;margin:0 auto;padding:32px 18px;line-height:1.65;
+}
+a{color:#60a5fa;text-decoration:none}
+a:hover{text-decoration:underline}
+.back{
+  display:inline-flex;align-items:center;gap:6px;margin-bottom:22px;
+  padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);color:#f8fafc;font-size:0.88rem;font-weight:600;
+}
+h1{font-size:1.9rem;font-weight:800;margin-bottom:16px;background:linear-gradient(90deg,#60a5fa,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:1.2rem;font-weight:700;margin:28px 0 12px}
+.contact-card{
+  background:#10172a;border:1px solid rgba(255,255,255,0.08);
+  padding:18px;border-radius:16px;display:flex;flex-direction:column;gap:8px;font-size:0.94rem;
+}
+.form-box{
+  background:#10172a;border:1px solid rgba(255,255,255,0.08);
+  padding:20px;border-radius:16px;
+}
+label{display:block;font-size:0.84rem;color:#94a3b8;margin:10px 0 5px;font-weight:600}
+input,textarea{
+  width:100%;padding:11px 13px;background:#0a0f1d;color:#f8fafc;
+  border:1px solid rgba(255,255,255,0.12);border-radius:10px;
+  font-family:inherit;font-size:0.92rem;outline:none;
+}
+input:focus,textarea:focus{border-color:#8b5cf6}
+button{
+  margin-top:14px;width:100%;padding:12px 20px;border:none;border-radius:11px;
+  background:linear-gradient(90deg,#3b82f6,#8b5cf6);color:#fff;
+  font-family:inherit;font-size:0.95rem;font-weight:700;cursor:pointer;
+}
+button:disabled{opacity:0.6;cursor:not-allowed}
+#cmsg{margin-top:12px;font-size:0.9rem;font-weight:600}
 </style>
 </head>
 <body>
-<a class="back" href="../index.html">&larr; Back to Home</a>
-<h1>Contact Us</h1>
+<a class="back" href="../index.html">← Back to Home</a>
+<h1>Contact &amp; Collaborations</h1>
 
 <div class="contact-card">
-<p>📧 Email: <a href="mailto:techbroutube@gmail.com">techbroutube@gmail.com</a></p>
-<p>📺 YouTube: <a href="https://www.youtube.com/c/TechBroReviewsbyRishu" target="_blank">Tech Bro Reviews by Rishu</a></p>
-<p>📷 Instagram: <a href="https://www.instagram.com/techbro_reviews" target="_blank">@techbro_reviews</a></p>
-<p>👍 Facebook: <a href="https://www.facebook.com/techbroreviews" target="_blank">Tech Bro Reviews</a></p>
+  <p>📧 <strong>Email:</strong> <a href="mailto:techbroutube@gmail.com">techbroutube@gmail.com</a></p>
+  <p>📺 <strong>YouTube:</strong> <a href="https://www.youtube.com/c/TechBroReviewsbyRishu" target="_blank" rel="noopener">Tech Bro Reviews by Rishu</a></p>
+  <p>📷 <strong>Instagram:</strong> <a href="https://www.instagram.com/techbro_reviews" target="_blank" rel="noopener">@techbro_reviews</a></p>
+  <p>👍 <strong>Facebook:</strong> <a href="https://www.facebook.com/techbroreviews" target="_blank" rel="noopener">Tech Bro Reviews</a></p>
 </div>
 
-<h2>Send a Message</h2>
-<form id="contactForm">
-<input type="text" id="cname" placeholder="Your Name" required>
-<input type="email" id="cemail" placeholder="Your Email" required>
-<textarea id="cmessage" rows="5" placeholder="Your Message" required></textarea>
-<button type="submit">Send Message</button>
-</form>
-<p id="cmsg" style="margin-top:10px;"></p>
+<h2>Send a Collaboration Message</h2>
+<div class="form-box">
+  <form id="contactForm">
+    <input type="hidden" name="_subject" value="New Collaboration Message — Tech Bro Reviews">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+
+    <label for="cname">Your Name</label>
+    <input type="text" id="cname" name="name" placeholder="Enter your name" required>
+
+    <label for="cemail">Your Email</label>
+    <input type="email" id="cemail" name="email" placeholder="you@example.com" required>
+
+    <label for="cmessage">Your Message</label>
+    <textarea id="cmessage" name="message" rows="5" placeholder="Share collaboration or inquiry details..." required></textarea>
+
+    <button type="submit" id="sendBtn">Send Message</button>
+    <p id="cmsg"></p>
+  </form>
+</div>
 
 <script>
-document.getElementById('contactForm').addEventListener('submit', function(e){
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
   e.preventDefault();
-  const msg = {
-    name: document.getElementById('cname').value,
-    email: document.getElementById('cemail').value,
-    message: document.getElementById('cmessage').value,
-    date: new Date().toISOString()
-  };
-  const messages = JSON.parse(localStorage.getItem('contact_messages') || '[]');
-  messages.push(msg);
-  localStorage.setItem('contact_messages', JSON.stringify(messages));
-  document.getElementById('cmsg').textContent = 'Thank you! Your message has been received.';
-  document.getElementById('cmsg').style.color = '#10b981';
-  this.reset();
+  const btn = document.getElementById('sendBtn');
+  const status = document.getElementById('cmsg');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  status.textContent = '';
+
+  try {
+    const formData = new FormData(this);
+    const res = await fetch('https://formsubmit.co/ajax/techbroutube@gmail.com', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: formData
+    });
+    const data = await res.json();
+    if (res.ok && (data.success === 'true' || data.success === true)) {
+      status.textContent = 'Thank you! Your message has been sent to Tech Bro Reviews.';
+      status.style.color = '#34d399';
+      this.reset();
+    } else {
+      throw new Error('Submission failed');
+    }
+  } catch (err) {
+    status.textContent = 'Could not send right now. Please email techbroutube@gmail.com directly.';
+    status.style.color = '#f87171';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Send Message';
+  }
 });
 </script>
 </body>
