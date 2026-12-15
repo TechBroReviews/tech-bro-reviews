@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="5c0055d351f47fefc2e9dc47688fc74d"/>
+<head>
+  <meta name="p:domain_verify" content="5c0055d351f47fefc2e9dc47688fc74d"/>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tech Bro Reviews — Honest Tech Product Recommendations</title>
@@ -548,14 +549,15 @@ function renderStore() {
 }
 
 function renderVideoSections() {
-  const videoPicks = ALL_PRODUCTS.filter(p => p.section === "video_pick" || (p.videos && p.videos.youtube));
+  const prodMap = Object.fromEntries(ALL_PRODUCTS.map(p => [p.id, p]));
+  const linkedIds = new Set(ALL_VIDEOS.map(v => v.productId).filter(Boolean));
+  const videoPicks = ALL_PRODUCTS.filter(p => p.section === "video_pick" || (p.videos && p.videos.youtube) || linkedIds.has(p.id));
   document.getElementById("videoProductsGrid").innerHTML = videoPicks.map(renderCard).join("");
 
-  const prodMap = Object.fromEntries(ALL_PRODUCTS.map(p => [p.id, p]));
   document.getElementById("videosGrid").innerHTML = ALL_VIDEOS.map(v => {
     const linked = v.productId ? prodMap[v.productId] : null;
-    const amz = linked ? affUrl(linked.purchaseOptions?.amazon, "amazon") : "";
-    const fk = linked ? affUrl(linked.purchaseOptions?.flipkart, "flipkart") : "";
+    const amz = linked ? affUrl(linked.purchaseOptions?.amazon, "amazon") : (v.amazonSearchUrl ? affUrl(v.amazonSearchUrl, "amazon") : "");
+    const fk = linked ? affUrl(linked.purchaseOptions?.flipkart, "flipkart") : (v.flipkartSearchUrl ? affUrl(v.flipkartSearchUrl, "flipkart") : "");
     return `
       <article class="video-card">
         <a class="vid-thumb" href="${v.videoUrl}" target="_blank" rel="noopener">
