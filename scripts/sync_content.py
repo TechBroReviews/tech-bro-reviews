@@ -103,6 +103,7 @@ def sync_youtube_videos():
         for old_id, old_item in existing.items():
             if old_id not in seen:
                 new_list.append(old_item)
+        os.makedirs(os.path.dirname(VIDEOS_PATH) or "data", exist_ok=True)
         with open(VIDEOS_PATH, "w", encoding="utf-8") as f:
             json.dump(new_list[:15], f, indent=2, ensure_ascii=False)
         print(f"Synced {len(new_list[:15])} videos to {VIDEOS_PATH}.")
@@ -240,7 +241,52 @@ def sync_products():
 
     with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
         json.dump(prods, f, indent=2, ensure_ascii=False)
+    generate_seo_and_rss(prods)
     print(f"Products synced: {len(prods)} total, {img_filled} new real images fetched, {oos_marked} marked out_of_stock.")
+
+
+
+def generate_seo_and_rss(prods: list):
+    """Regenerate sitemap.xml and feed.xml (for Google Search, Discover, and Pinterest RSS)."""
+    from datetime import datetime, timezone
+    from xml.sax.saxutils import escape
+
+    site_url = os.getenv("SITE_URL", "https://tech-bro-reviews.pages.dev").rstrip("/")
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    now_rfc = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+    cats = sorted({p.get("category", "") for p in prods if p.get("category")})
+    urls = [f"{site_url}/", f"{site_url}/pages/about.html", f"{site_url}/pages/contact.html"]
+    urls += [f"{site_url}/pages/category.html?cat={urllib.parse.quote(c)}" for c in cats]
+
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in urls:
+        sm.append(f"  <url><loc>{escape(u)}</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq></url>")
+    sm.append("</urlset>")
+    with open("sitemap.xml", "w", encoding="utf-8") as f:
+        f.write("\n".join(sm) + "\n")
+
+    items = []
+    for p in [x for x in prods if x.get("status") != "out_of_stock" and x.get("imageUrl")][:40]:
+        t = escape(f"{p['name']} — {p.get('price', '')}".strip(" —"))
+        d = escape(f"{p.get('description', '')} | Category: {p.get('category', '')} | Tech Bro Reviews")
+        lnk = escape(f"{site_url}/pages/category.html?cat={urllib.parse.quote(p.get('category', 'All'))}#{p['id']}")
+        img = escape(p["imageUrl"])
+        items.append(
+            f"  <item>\n    <title>{t}</title>\n    <link>{lnk}</link>\n    <guid isPermaLink=\"false\">{escape(p['id'])}</guid>\n    <pubDate>{now_rfc}</pubDate>\n    <description>{d}</description>\n    <media:content url=\"{img}\" medium=\"image\" />\n    <enclosure url=\"{img}\" type=\"image/jpeg\" />\n  </item>"
+        )
+
+    rss = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n'
+        f"  <title>Tech Bro Reviews — Trending Tech &amp; Deals</title>\n  <link>{site_url}/</link>\n"
+        f"  <description>Latest trending tech deals curated by Tech Bro Reviews.</description>\n  <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        + "\n".join(items)
+        + "\n</channel>\n</rss>\n"
+    )
+    with open("feed.xml", "w", encoding="utf-8") as f:
+        f.write(rss)
+    print("Regenerated sitemap.xml and feed.xml.")
 
 
 if __name__ == "__main__":
