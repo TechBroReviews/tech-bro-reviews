@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tech-bro-reviews.pages.dev/sitemap.xml
+Sitemap: https://tech-bro-reviews.techbxonline.workers.dev/sitemap.xml
