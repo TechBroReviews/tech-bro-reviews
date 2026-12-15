@@ -490,7 +490,7 @@
     "reviewsCount": "840",
     "description": "Dimensity 7360 Max, 8,000mAh massive battery, and 144Hz AMOLED.",
     "imageUrl": "https://rukminim3.flixcart.com/image/480/480/xif0q/mobile/r/1/d/-original-imahrnf4cmgvsneb.jpeg?q=80",
-    "status": "available",
+    "status": "out_of_stock",
     "purchaseOptions": {
       "amazon": "https://www.amazon.in/s?k=OPPO+K14+Plus+5G&tag=techbroreview-21",
       "flipkart": "https://www.flipkart.com/oppo-k14-plus-5g-solar-orange-128-gb/p/itm6b2b1016fd57a?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
@@ -3128,7 +3128,7 @@
     "id": "hom-95033",
     "name": "V-Guard Zio 5L Instant Geyser",
     "category": "Home Gadgets",
-    "section": "trending",
+    "section": "video_pick",
     "badge": "BEST SELLER",
     "highlight": "BEST SELLER",
     "featured": false,
@@ -3146,7 +3146,7 @@
       "flipkart": "https://www.flipkart.com/search?q=V-Guard+Zio+5L+Instant+Geyser&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
-      "youtube": ""
+      "youtube": "https://www.youtube.com/watch?v=lsBIhoarork"
     }
   },
   {
@@ -3453,7 +3453,7 @@
     "id": "hom-52209",
     "name": "Voltas 1.5 Ton 3 Star Inverter AC",
     "category": "Home Gadgets",
-    "section": "trending",
+    "section": "video_pick",
     "badge": "BEST SELLER",
     "highlight": "BEST SELLER",
     "featured": false,
@@ -3471,7 +3471,7 @@
       "flipkart": "https://www.flipkart.com/search?q=Voltas+1.5+Ton+3+Star+Inverter+AC&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
-      "youtube": ""
+      "youtube": "https://www.youtube.com/watch?v=Kq-_D-WDcwg"
     }
   },
   {
@@ -3503,7 +3503,7 @@
     "id": "hom-58957",
     "name": "LG 7Kg 5 Star Front Load Washer",
     "category": "Home Gadgets",
-    "section": "trending",
+    "section": "video_pick",
     "badge": "BEST SELLER",
     "highlight": "BEST SELLER",
     "featured": false,
@@ -3521,7 +3521,7 @@
       "flipkart": "https://www.flipkart.com/search?q=LG+7Kg+5+Star+Front+Load+Washer&affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
-      "youtube": ""
+      "youtube": "https://www.youtube.com/watch?v=p4blZuDWe-4"
     }
   },
   {
@@ -4953,7 +4953,7 @@
     "id": "lg-55-4k-webos-tv",
     "name": "LG 55-inch 4K Smart WebOS TV (2026)",
     "category": "Electronics",
-    "section": "trending",
+    "section": "video_pick",
     "badge": "HOT PICK",
     "highlight": "HOT PICK",
     "featured": true,
@@ -4971,7 +4971,7 @@
       "flipkart": "https://www.flipkart.com/lg-ai-nano-nu87-139-cm-55-inch-ultra-hd-4k-led-smart-webos-tv-2026-detail-enhancer-hdr10-pro-4k-super-upscaling-7-processor-gen9-dolby-atmos-sound-pro-9-1-2-ch-multi-google-gemini-ms-copilot-linear-flow-design-60hz-vrr-5-years-os-upgrade-secured-shield-channels/p/itm50cf3ddba86f1?affid=inf_dd0423fe-569b-4b29-9c0e-59586261b1e2"
     },
     "videos": {
-      "youtube": ""
+      "youtube": "https://www.youtube.com/watch?v=dCG8bSacHnU"
     }
   },
   {
