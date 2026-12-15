@@ -251,7 +251,7 @@ def generate_seo_and_rss(prods: list):
     from datetime import datetime, timezone
     from xml.sax.saxutils import escape
 
-    site_url = os.getenv("SITE_URL", "https://tech-bro-reviews.pages.dev").rstrip("/")
+    site_url = os.getenv("SITE_URL", "https://tech-bro-reviews.techbxonline.workers.dev").rstrip("/")
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     now_rfc = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
 
