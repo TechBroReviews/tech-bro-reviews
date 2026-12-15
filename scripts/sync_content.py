@@ -63,6 +63,57 @@ def resolve_channel_id() -> str:
         return ""
 
 
+
+STOP_WORDS = {
+    "review", "malayalam", "unboxing", "tech", "bro", "reviews", "shorts", "short",
+    "video", "videos", "camera", "gaming", "test", "battery", "display", "price",
+    "india", "in", "the", "a", "an", "and", "or", "for", "with", "under", "best",
+    "top", "new", "2025", "2026", "hands", "on", "first", "look", "vs", "worth",
+    "buying", "buy", "launch", "features", "specs", "comparison", "full", "honest"
+}
+
+
+def normalize_tokens(text: str) -> list:
+    cleaned = re.sub(r"\([^)]*\)", " ", text.lower())
+    cleaned = re.sub(r"[^a-z0-9+]+", " ", cleaned)
+    return [t for t in cleaned.split() if len(t) >= 2 and t not in STOP_WORDS]
+
+
+def clean_video_query(title: str) -> str:
+    base = re.split(r"[|•—–]", title)[0]
+    base = re.sub(r"#\w+", " ", base)
+    tokens = normalize_tokens(base)
+    return " ".join(tokens[:6]).strip()
+
+
+def match_product_for_video(title: str, prods: list):
+    t_low = title.lower()
+    t_tokens = set(normalize_tokens(title))
+    if not t_tokens:
+        return None
+    best_prod = None
+    best_score = 0
+    for p in prods:
+        p_name = p.get("name", "")
+        core = re.sub(r"\([^)]*\)", "", p_name).strip().lower()
+        if len(core) >= 6 and core in t_low:
+            score = 100 + len(core)
+            if score > best_score:
+                best_score = score
+                best_prod = p
+            continue
+        p_tokens = set(normalize_tokens(p_name))
+        if len(p_tokens) < 2:
+            continue
+        overlap = len(t_tokens & p_tokens)
+        if overlap >= 3 or (overlap >= 2 and overlap == len(p_tokens)):
+            score = overlap * 10 - abs(len(p_tokens) - overlap)
+            if score > best_score:
+                best_score = score
+                best_prod = p
+    return best_prod
+
+
 def sync_youtube_videos():
     cid = resolve_channel_id()
     if not cid:
@@ -79,6 +130,12 @@ def sync_youtube_videos():
             for item in json.load(f):
                 existing[item["id"]] = item
 
+    prods = []
+    prods_changed = False
+    if os.path.exists(PRODUCTS_PATH):
+        with open(PRODUCTS_PATH, "r", encoding="utf-8") as f:
+            prods = json.load(f)
+
     new_list = []
     for entry in root.findall("atom:entry", ns)[:12]:
         vid_id = entry.findtext("yt:videoId", default="", namespaces=ns)
@@ -87,16 +144,48 @@ def sync_youtube_videos():
         if not vid_id:
             continue
         prev = existing.get(vid_id, {})
-        new_list.append({
+        prod_id = prev.get("productId", "")
+        amz_search = prev.get("amazonSearchUrl", "")
+        fk_search = prev.get("flipkartSearchUrl", "")
+        vid_url = f"https://www.youtube.com/watch?v={vid_id}"
+
+        if not prod_id and prods:
+            matched = match_product_for_video(title, prods)
+            if matched:
+                prod_id = matched["id"]
+                if matched.get("section") != "video_pick":
+                    matched["section"] = "video_pick"
+                    prods_changed = True
+                vids_obj = matched.setdefault("videos", {})
+                if not vids_obj.get("youtube"):
+                    vids_obj["youtube"] = vid_url
+                    prods_changed = True
+
+        if not prod_id and (not amz_search or not fk_search):
+            q = clean_video_query(title)
+            if len(q) >= 4:
+                amz_search = append_affiliate(f"https://www.amazon.in/s?k={urllib.parse.quote_plus(q)}")
+                fk_search = append_affiliate(f"https://www.flipkart.com/search?q={urllib.parse.quote_plus(q)}")
+
+        item = {
             "id": vid_id,
             "title": title,
             "platform": "youtube",
             "thumbnailUrl": f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg",
-            "videoUrl": f"https://www.youtube.com/watch?v={vid_id}",
+            "videoUrl": vid_url,
             "meta": prev.get("meta") or "YouTube • Tech Bro Reviews",
             "dateAdded": published or prev.get("dateAdded", ""),
-            "productId": prev.get("productId", ""),
-        })
+            "productId": prod_id,
+        }
+        if amz_search:
+            item["amazonSearchUrl"] = amz_search
+        if fk_search:
+            item["flipkartSearchUrl"] = fk_search
+        new_list.append(item)
+
+    if prods_changed and prods:
+        with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
+            json.dump(prods, f, indent=2, ensure_ascii=False)
 
     if new_list:
         seen = {v["id"] for v in new_list}
