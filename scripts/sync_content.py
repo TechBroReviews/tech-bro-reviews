@@ -5,6 +5,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -114,14 +115,45 @@ def match_product_for_video(title: str, prods: list):
     return best_prod
 
 
+def fetch_youtube_rss_safe(url: str, timeout: int = 20, retry_delays=(5, 15, 30)):
+    """Fetch YouTube RSS with retries/backoff. Returns None on persistent transient errors (no noisy CI failure mail)."""
+    max_attempts = len(retry_delays) + 1
+    req = urllib.request.Request(url, headers=HEADERS)
+    for attempt in range(1, max_attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            is_transient = exc.code in (429, 500, 502, 503, 504)
+            if not is_transient:
+                raise
+            print(f"[WARN] YouTube RSS HTTP {exc.code} (attempt {attempt}/{max_attempts})")
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            print(f"[WARN] YouTube RSS network error (attempt {attempt}/{max_attempts}): {exc}")
+
+        if attempt < max_attempts:
+            delay = retry_delays[attempt - 1]
+            print(f"[INFO] Retrying YouTube RSS in {delay}s...")
+            time.sleep(delay)
+
+    print("[WARN] YouTube RSS temporarily unavailable after retries; keeping existing data/videos.json.")
+    return None
+
+
 def sync_youtube_videos():
     cid = resolve_channel_id()
     if not cid:
         print("Could not resolve YouTube channel ID; keeping existing data/videos.json.")
         return
     rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
-    xml_data = urllib.request.urlopen(rss_url, timeout=15).read()
-    root = ET.fromstring(xml_data)
+    xml_data = fetch_youtube_rss_safe(rss_url)
+    if xml_data is None:
+        return
+    try:
+        root = ET.fromstring(xml_data)
+    except ET.ParseError as exc:
+        print(f"[WARN] YouTube RSS returned invalid XML ({exc}); keeping existing data/videos.json.")
+        return
     ns = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
     existing = {}
